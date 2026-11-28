@@ -1,0 +1,6 @@
+{
+  "name": "StreamVault",
+  "description": "Extract YouTube video metadata, inspect MP4 and MP3 quality streams, and download muxed media files cleanly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
